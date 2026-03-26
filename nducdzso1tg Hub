@@ -1,0 +1,6 @@
+Config ={
+    namescript = "nducdzso1tg",~~Tên Script
+    logoscript ="1768976723",ID Logo Script
+    tacgia ="mấy thằng Tày bt cái gì"~~Tên Tác Giả
+}
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/2ffcdb62773f587bfb9eb0d52bb35b0c.lua"))()
